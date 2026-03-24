@@ -1,4 +1,4 @@
-package com.travelwithbullseye
+package com.travelwith.bullseye
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
